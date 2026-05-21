@@ -2,7 +2,7 @@
 title: "rmarkdown"
 author: "zakariae essadqui"
 date: "2026-05-20"
-output: html_document
+output: pdf_document
 ---
 
 ```{r setup, include=FALSE}
